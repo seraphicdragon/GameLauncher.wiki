@@ -19,7 +19,7 @@ After that... you're playing Weebio Kart with the latest updates! The Game Launc
 
 Network play should be easy to set up, but it requires you to allow Weebio Kart to open up a UDP Port on your device (like Valheim, Minecraft, etc.).  Weebio Kart does not support dedicated servers, so it's just up to you to host the game.
 
-Network play is at a very experimental state. Your online experience will vary...
+Network play is at a very experimental state. Your online experience may vary...
 
 
 
