@@ -1,3 +1,17 @@
+**Star Power-up Music overlaps with Credit's Music (8/26/2022)**
+
+The Credit's song will not turn its volume to 0 whenever a user uses a star power.
+
+
+**Star Power not invincible against other items (8/26/2022)**
+
+Star power does not make the driver invincible.
+
+**Ghost Drivers (8/26/2022)**
+
+Some drivers are missing after the first race.
+
+
 **Lakitu Bug (8/26/2022)**
 
 There's a chance if Lakitu picks you up, you could damage your "Drift". 
