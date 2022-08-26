@@ -12,7 +12,7 @@ Use this link to download the Game Launcher: [https://github.com/seraphicdragon/
 
 After you download the Game Launcher go into the folder and click SecretGameEngine.exe. The launcher will show up. Click "Sign In" (You're not really signing into anything, it was a relic from GitHub that never got removed) and then click "Play Game". It might take a while to download the file.
 
-After that... you're playing Weebio Kart with the latest updates! The Game Launcher will always check if a new version is available on GitHub.
+Now you're playing Weebio Kart with the latest updates!
 
 
 **Network Play:**
