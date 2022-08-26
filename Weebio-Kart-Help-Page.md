@@ -10,7 +10,7 @@ Prerequisites:
 Use this link to download the Game Launcher: [https://github.com/seraphicdragon/GameLauncher/releases/download/gamelauncher/GameLauncher.zip](https://github.com/seraphicdragon/GameLauncher/releases/download/gamelauncher/GameLauncher.zip)
 
 
-After you download the Game Launcher go into the folder and click SecretGameEngine.exe. The launcher will show up. Click "Sign In" (You're not really signing into anything really, it was an relic from GitHub) and then click "Play Game". It might take a while to download the file.
+After you download the Game Launcher go into the folder and click SecretGameEngine.exe. The launcher will show up. Click "Sign In" (You're not really signing into anything, it was an relic from GitHub) and then click "Play Game". It might take a while to download the file.
 
 After that... you're playing Weebio Kart with the latest updates! The Game Launcher will always check if a new version is available on GitHub.
 
