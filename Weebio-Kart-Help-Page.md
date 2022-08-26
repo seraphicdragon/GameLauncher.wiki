@@ -4,7 +4,6 @@ Prerequisites:
 - Steam Account (required for Platform Support)
 - Discord Account (optional)
 
-
 **How to install:**
 
 
