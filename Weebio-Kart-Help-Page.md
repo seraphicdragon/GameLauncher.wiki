@@ -22,7 +22,7 @@ Network play should be easy to set up, but it requires you to allow Weebio Kart 
 Network play is at a very experimental state. Your online experience may vary...
 
 
-
-
+**Report Issues:**
+Probably the thing I care about the most... feedback. Unfortunately I don't have any tools at the moment to report issues for my side projects (publicly). I'm trying to get Discord integrated into the game launcher to allow a seamless way to report issues without even going to Discord (game crashes would just immediately send logs to Discord).
 
 
