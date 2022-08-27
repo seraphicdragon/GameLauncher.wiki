@@ -1,25 +1,37 @@
+**Sparks causes multiplayer desyncs (8/26/2022)**
+
+Sparks will cause the multiplayer game to desync causing clients to no longer use items.
+
+
+
 **Star Power-up Music overlaps with Credit's Music (8/26/2022)**
+
 The Credit's song will not turn its volume to 0 whenever a user uses a star power.
 
 
 
 **Star Power not invincible against other items (8/26/2022)**
+
 Star power does not make the driver invincible.
 
 
 **Ghost Drivers (8/26/2022)**
+
 Some drivers are missing after the first race.
 
 
 **Lakitu Bug (8/26/2022)**
+
 There's a chance if Lakitu picks you up, you could damage your "Drift". 
 
 
 
 **Stuck on Walls (8/26/2022)**
+
 You can get stuck on walls if you are para-gliding. The "Wall Hit" code is still in experimental phase
 
 
 
 **Game stops loading map (8/26/2022)**
+
 If you press too fast on the Results screen after a race, you could potentially soft-freeze the game
