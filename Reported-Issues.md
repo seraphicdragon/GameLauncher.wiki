@@ -1,7 +1,6 @@
-**Sparks causes multiplayer desyncs (8/26/2022)**
+~~**Sparks causes multiplayer desyncs (8/26/2022)**~~
 
-Sparks will cause the multiplayer game to desync causing clients to no longer use items.
-
+~~Sparks will cause the multiplayer game to desync causing clients to no longer use items.~~
 
 
 **Star Power-up Music overlaps with Credit's Music (8/26/2022)**
