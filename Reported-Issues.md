@@ -19,9 +19,9 @@ Star power does not make the driver invincible.
 Some drivers are missing after the first race.
 
 
-**Lakitu Bug (8/26/2022) [#1](../issues/1)
+~~**Lakitu Bug (8/26/2022)**~~ [#1](../issues/1)
 
-There's a chance if Lakitu picks you up, you could damage your "Drift". 
+~~There's a chance if Lakitu picks you up, you could damage your "Drift".~~
 
 
 
