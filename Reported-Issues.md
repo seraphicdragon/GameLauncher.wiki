@@ -34,3 +34,9 @@ You can get stuck on walls if you are para-gliding. The "Wall Hit" code is still
 **Game stops loading map (8/26/2022)**
 
 If you press too fast on the Results screen after a race, you could potentially soft-freeze the game
+
+
+
+**Drivers hit themselves with their own shells sometimes (8/31/2022)**
+
+Green Shells and Red Shells can hit their original owners.
