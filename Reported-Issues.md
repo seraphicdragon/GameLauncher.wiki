@@ -37,6 +37,13 @@ If you press too fast on the Results screen after a race, you could potentially 
 
 
 
-**Drivers hit themselves with their own shells sometimes (8/31/2022)**
+**Drivers hit themselves with their own shells sometimes (8/31/2022)** [#2](../issues/3)
 
 Green Shells and Red Shells can hit their original owners.
+
+
+
+**Client side can't use items sometimes(8/31/2022)** [#3](../issues/3)
+
+A rare occurrence where the client can't use their items.
+
