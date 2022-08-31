@@ -59,7 +59,7 @@ A rare occurrence where the client can't use their items.
 <br/>
 
 
-**Client side gets stuck after race** [#4](../issues/3)
+**Client side gets stuck after race** [#4](../issues/4)
 
 The client may get stuck in limbo after they finish a race. It's due to the Server sending the command to end the race but the client is strangely not doing that.
 <br/>
