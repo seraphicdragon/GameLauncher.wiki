@@ -1,8 +1,4 @@
-~~**Sparks causes multiplayer desyncs (8/26/2022)**~~
 
-~~Sparks will cause the multiplayer game to desync causing clients to no longer use items.~~
-<br/>
-<br/>
 
 **Star Power-up Music overlaps with Credit's Music (8/26/2022)**
 
@@ -24,11 +20,6 @@ Some drivers are missing after the first race.
 <br/>
 <br/>
 
-~~**Lakitu Bug (8/26/2022)**~~ [#1](../issues/1)
-
-~~There's a chance if Lakitu picks you up, you could damage your "Drift".~~
-<br/>
-<br/>
 
 
 **Stuck on Walls (8/26/2022)**
@@ -62,5 +53,15 @@ A rare occurrence where the client can't use their items.
 **Client side gets stuck after race** [#4](../issues/4)
 
 The client may get stuck in limbo after they finish a race. It's due to the Server sending the command to end the race but the client is strangely not doing that.
+<br/>
+<br/>
+~~**Sparks causes multiplayer desyncs (8/26/2022)**~~
+
+~~Sparks will cause the multiplayer game to desync causing clients to no longer use items.~~
+<br/>
+<br/>
+~~**Lakitu Bug (8/26/2022)**~~ [#1](../issues/1)
+
+~~There's a chance if Lakitu picks you up, you could damage your "Drift".~~
 <br/>
 <br/>
