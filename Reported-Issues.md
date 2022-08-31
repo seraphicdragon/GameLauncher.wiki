@@ -57,3 +57,10 @@ Green Shells and Red Shells can hit their original owners.
 A rare occurrence where the client can't use their items.
 <br/>
 <br/>
+
+
+**Client side gets stuck after race** [#4](../issues/3)
+
+The client may get stuck in limbo after they finish a race. It's due to the Server sending the command to end the race but the client is strangely not doing that.
+<br/>
+<br/>
