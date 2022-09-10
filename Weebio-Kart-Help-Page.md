@@ -28,4 +28,8 @@ Network play is at a very experimental state. Your online experience may vary...
 
 Unfortunately I don't have any tools at the moment to report issues for my side projects (publicly). I'm trying to get Discord integrated into the game launcher to allow a seamless way to report issues without even going to Discord (game crashes would just immediately send logs to Discord/GitHub).
 
+If you do have a GitHub account, you can freely add issues here:
+https://github.com/seraphicdragon/GameLauncher/issues
+
+
 
