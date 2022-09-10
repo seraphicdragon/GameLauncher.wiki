@@ -2,7 +2,7 @@ Welcome to the Weebio Kart wiki!
 
 Prerequisites:
 - Steam Account (required for Platform Support)
-- Discord Account (optional)
+- Discord Account (optional, though you'll get a weird Windows pop up saying which app to open... just close and return to Weebio Kart)
 
 **How to install:**
 
